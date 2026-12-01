@@ -3,12 +3,369 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>近藤恵理のホームページ</title>
+  <title>近藤恵理 | Eri Kondo - 音声学・音響分析の研究</title>
+  <meta name="description" content="近藤恵理(北九州市立大学大学院 博士後期課程)の研究紹介ページ。第二言語の発話の音響分析、調音運動の可視化、音響特徴に基づく生成AIの研究。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>こんにちは、近藤恵理です</h1>
-  <p>趣味は旅行です。</p>
-  <a href="mailto:buttertree@icloud.com">お問い合わせ</a>
+
+  <!-- 背景のふわふわ飾り -->
+  <div class="bg-deco" aria-hidden="true">
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <svg class="star s1" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+    <svg class="star s2" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+    <svg class="star s3" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+  </div>
+
+  <header class="site-header">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h4l3-8 4 16 4-12 3 8 3-4h4l3-6 3 10 3-4h2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Eri Kondo
+    </a>
+    <nav>
+      <a href="#profile">プロフィール</a>
+      <a href="#research">研究内容</a>
+      <a href="#career">経歴</a>
+      <a href="#works">業績</a>
+      <a href="#gallery">ギャラリー</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- トップ -->
+    <section class="hero">
+      <div class="photo-wrap">
+        <svg class="photo-blob" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M44.7,-58.3C57.2,-49.9,66.1,-35.5,70.4,-19.7C74.7,-3.9,74.4,13.3,67.4,27.1C60.4,40.9,46.7,51.3,31.6,58.7C16.5,66.1,0,70.5,-16.9,68.6C-33.8,66.7,-51.1,58.5,-61.6,45C-72.1,31.5,-75.8,12.7,-72.6,-4.2C-69.4,-21.1,-59.3,-36.1,-46.1,-44.4C-32.9,-52.7,-16.4,-54.3,0.2,-54.6C16.9,-54.9,32.2,-66.7,44.7,-58.3Z" transform="translate(100 100) scale(1.35)"/>
+        </svg>
+        <img src="images/profile.jpg" alt="近藤恵理の写真" class="hero-photo">
+        <div class="speech" aria-hidden="true">Hello!<br><small>こんにちは</small></div>
+        <svg class="sparkle sp1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+        <svg class="sparkle sp2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+      </div>
+      <div class="hero-text">
+        <p class="hero-sub">Phonetics / Acoustic Analysis / Speech Visualization</p>
+        <h1>近藤 恵理 <span>Eri Kondo</span></h1>
+        <p>北九州市立大学大学院 国際環境工学研究科<br>融合システムコース 博士後期課程</p>
+        <!-- 声の波のイラスト -->
+        <svg class="hero-wave" viewBox="0 0 320 50" aria-hidden="true">
+          <g fill="currentColor">
+            <rect x="0" y="21" width="6" height="8" rx="3"/><rect x="12" y="15" width="6" height="20" rx="3"/>
+            <rect x="24" y="8" width="6" height="34" rx="3"/><rect x="36" y="2" width="6" height="46" rx="3"/>
+            <rect x="48" y="10" width="6" height="30" rx="3"/><rect x="60" y="17" width="6" height="16" rx="3"/>
+            <rect x="72" y="5" width="6" height="40" rx="3"/><rect x="84" y="12" width="6" height="26" rx="3"/>
+            <rect x="96" y="19" width="6" height="12" rx="3"/><rect x="108" y="9" width="6" height="32" rx="3"/>
+            <rect x="120" y="3" width="6" height="44" rx="3"/><rect x="132" y="14" width="6" height="22" rx="3"/>
+            <rect x="144" y="20" width="6" height="10" rx="3"/><rect x="156" y="11" width="6" height="28" rx="3"/>
+            <rect x="168" y="6" width="6" height="38" rx="3"/><rect x="180" y="16" width="6" height="18" rx="3"/>
+            <rect x="192" y="21" width="6" height="8" rx="3"/><rect x="204" y="13" width="6" height="24" rx="3"/>
+            <rect x="216" y="7" width="6" height="36" rx="3"/><rect x="228" y="15" width="6" height="20" rx="3"/>
+            <rect x="240" y="20" width="6" height="10" rx="3"/><rect x="252" y="12" width="6" height="26" rx="3"/>
+            <rect x="264" y="17" width="6" height="16" rx="3"/><rect x="276" y="21" width="6" height="8" rx="3"/>
+            <rect x="288" y="18" width="6" height="14" rx="3"/><rect x="300" y="22" width="6" height="6" rx="3"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 波の区切り線 -->
+    <svg class="divider" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 15 Q 25 0 50 15 T 100 15 T 150 15 T 200 15 T 250 15 T 300 15 T 350 15 T 400 15 T 450 15 T 500 15 T 550 15 T 600 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+    </svg>
+
+    <!-- プロフィール -->
+    <section id="profile" class="card">
+      <h2>プロフィール</h2>
+      <p>
+        英語学・談話研究から出発し、現在は工学の大学院で、話しことばを「音」として分析する研究をしています。
+        日本語を話す外国人や、英語を話す日本人の発音を、Praat などのツールでフォルマント(声の響きの特徴)から分析し、
+        その結果を目で見てわかる形にする方法や、生成AIと組み合わせる方法を探っています。
+      </p>
+      <ul class="tags">
+        <li>音声学</li>
+        <li>音響分析</li>
+        <li>第二言語の発音</li>
+        <li>日本語教育</li>
+        <li>英語教育</li>
+        <li>生成AI</li>
+      </ul>
+    </section>
+
+    <!-- 研究内容 -->
+    <section id="research">
+      <h2 class="section-title">研究内容</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- マイクと声の波 -->
+            <svg viewBox="0 0 160 110">
+              <circle cx="80" cy="55" r="48" fill="#fde2e8"/>
+              <path d="M30 40 q-10 15 0 30 M20 32 q-16 23 0 46" fill="none" stroke="#c9b8ec" stroke-width="4" stroke-linecap="round"/>
+              <path d="M130 40 q10 15 0 30 M140 32 q16 23 0 46" fill="none" stroke="#c9b8ec" stroke-width="4" stroke-linecap="round"/>
+              <rect x="66" y="22" width="28" height="46" rx="14" fill="#f4a6b8"/>
+              <path d="M72 34h16 M72 42h16 M72 50h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+              <path d="M58 56 q0 22 22 22 q22 0 22 -22" fill="none" stroke="#5a4a52" stroke-width="4" stroke-linecap="round"/>
+              <path d="M80 78 v12 M68 92 h24" stroke="#5a4a52" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="120" cy="20" r="4" fill="#ffd6a5"/><circle cx="38" cy="92" r="3" fill="#ffd6a5"/>
+            </svg>
+          </div>
+          <h3>学習者の発音の音響分析</h3>
+          <p>外国人が話す日本語「わたし」や、日本人学習者の英語の r・子音連続・二重母音 /ai/ などを、フォルマント(F1・F2)から分析し、母語の影響や誤りの傾向を調べています。</p>
+        </article>
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- 母音図(F1・F2)のグラフ -->
+            <svg viewBox="0 0 160 110">
+              <rect x="22" y="8" width="116" height="94" rx="18" fill="#e9e2f7"/>
+              <path d="M40 24 L120 24 L104 88 L60 88 Z" fill="#fff" stroke="#c9b8ec" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="44" cy="28" r="6" fill="#f4a6b8"/><circle cx="116" cy="28" r="6" fill="#a8d8c8"/>
+              <circle cx="82" cy="86" r="6" fill="#ffd6a5"/><circle cx="64" cy="56" r="5" fill="#f4a6b8" opacity=".6"/>
+              <circle cx="98" cy="50" r="5" fill="#a8d8c8" opacity=".6"/>
+              <path d="M50 34 Q 70 70 80 80" fill="none" stroke="#5a4a52" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/>
+              <path d="M74 76 l7 5 l1 -9" fill="none" stroke="#5a4a52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="30" y="20" font-size="10" fill="#9a8790" font-family="sans-serif">F2</text>
+              <text x="124" y="98" font-size="10" fill="#9a8790" font-family="sans-serif">F1</text>
+            </svg>
+          </div>
+          <h3>調音運動の可視化</h3>
+          <p>静止したスペクトログラムではなく、正規化した F1・F2 を2次元の座標に変換し、口の動きをリアルタイムで「見える化」するシステムを開発しています。</p>
+        </article>
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- 音から絵が生まれるイラスト -->
+            <svg viewBox="0 0 160 110">
+              <circle cx="80" cy="55" r="48" fill="#fff1e6"/>
+              <g fill="#c9b8ec">
+                <rect x="14" y="48" width="5" height="14" rx="2.5"/><rect x="23" y="40" width="5" height="30" rx="2.5"/>
+                <rect x="32" y="46" width="5" height="18" rx="2.5"/><rect x="41" y="36" width="5" height="38" rx="2.5"/>
+              </g>
+              <path d="M52 55 h12 l-5 -5 M64 55 l-5 5" fill="none" stroke="#5a4a52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="72" y="26" width="66" height="56" rx="10" fill="#fff" stroke="#f4a6b8" stroke-width="4"/>
+              <circle cx="120" cy="42" r="7" fill="#ffd6a5"/>
+              <path d="M76 76 l20 -22 l14 14 l8 -8 l16 16 z" fill="#a8d8c8"/>
+              <path d="M142 14 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z" fill="#f4a6b8"/>
+              <path d="M66 18 l1.5 4 l4 1.5 l-4 1.5 l-1.5 4 l-1.5 -4 l-4 -1.5 l4 -1.5 z" fill="#ffd6a5"/>
+            </svg>
+          </div>
+          <h3>音響特徴に基づく生成AI</h3>
+          <p>Librosa と短時間フーリエ変換(STFT)で抽出した音の特徴を、映像の動きや明るさに直接対応させる、低遅延で説明可能な Text-to-Image の仕組みを提案しています。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 経歴 -->
+    <section id="career" class="card">
+      <h2>経歴</h2>
+      <h3 class="sub">学歴</h3>
+      <dl class="timeline">
+        <dt>2001年3月</dt><dd>日本女子大学 文学部 英文学科 卒業</dd>
+        <dt>2003年3月</dt><dd>日本女子大学大学院 文学研究科 英文学専攻 博士前期課程 修了(修士論文:Left-dislocation in American English Discourse)</dd>
+        <dt>2024年4月</dt><dd>北九州市立大学大学院 国際環境工学研究科 融合システムコース 博士後期課程 入学</dd>
+        <dt>2025年9月</dt><dd>大手前大学 現代社会学部 通信教育課程 科目等履修生(日本語副専攻)</dd>
+      </dl>
+
+      <h3 class="sub">教育・TA経験</h3>
+      <dl class="timeline">
+        <dt>2002年4月〜2003年3月</dt><dd>TA(社会言語学)</dd>
+        <dt>2024年7月</dt><dd>TA(八幡南高校 お出迎え企画)</dd>
+        <dt>2025年10月〜2026年1月</dt><dd>TA(アルゴリズム入門)</dd>
+      </dl>
+
+      <div class="grid two">
+        <div>
+          <h3 class="sub">資格・語学</h3>
+          <ul class="plain">
+            <li>中学校教諭専修免許(英語)</li>
+            <li>高等学校教諭専修免許(英語)</li>
+            <li>英語:CEFR C1(自己評価)、TOEIC 790</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">所属学会・その他</h3>
+          <ul class="plain">
+            <li>IEEE、ACM、情報処理学会</li>
+            <li>日本言語学会</li>
+            <li>JST 奨学生(2024年〜)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 業績 -->
+    <section id="works" class="card">
+      <h2>研究業績</h2>
+
+      <h3 class="sub">論文</h3>
+      <ol class="works" reversed>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Acoustic Variability of the /ai/ Diphthong: The Impact of Phonetic Context and Articulatory Behavior</p>
+          <p class="meta">共著(3名)/ IEEE / 査読あり</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Beyond Symbolic Representation in Text-to-Image: A Low-Latency Generative AI Framework Grounded in Acoustic and Explainable Mapping</p>
+          <p class="meta">Kamran Muhammad, Eri Kondo, Takehito Hayami / Boston journal / 査読あり</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Foreigners' Watashi, in Speech Productions, Analyzed as Japanese Acoustic Features and Errors</p>
+          <p class="meta">Eri Kondo, Kamran Muhammad, Takehito Hayami / IEEE ICCITX / 査読あり</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Systematic Visualization of Articulatory Motion and Formant-to-Coordinate Mapping Across Classes and Groups</p>
+          <p class="meta">Eri Kondo, Kamran Muhammad, Takehito Hayami / IEEE ICCITX / 査読あり</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <p class="title">Acoustic Tendencies through Praat</p>
+          <p class="meta">共著(4名)/ International Journal of Latest Research in Humanities and Social Science, Vol. 8, Issue 11, pp. 39-57</p>
+        </li>
+        <li>
+          <span class="year">2022</span>
+          <p class="title">Discourse-Pragmatic Functions for Applications to Shared and Thematic Information Structures</p>
+          <p class="meta">単著 / Global Journal of Human Social Science: G - Linguistics &amp; Education, Vol. 22, Issue 2, pp. 1-13 / 査読あり</p>
+        </li>
+      </ol>
+
+      <h3 class="sub">学会発表</h3>
+      <ol class="works" reversed>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Text-to-Speech and Image: Real-time Interactive AI Possibilities and Educational Users</p>
+          <p class="meta">口頭発表(共同3名)/ FIT2026</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">ゴリラ心理実験から検証した日本語学習者と認知:日本語ボランティアインターンシップ遠隔指導からの報告</p>
+          <p class="meta">口頭発表(共同2名)/ FIT2026</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">F1 and F2 Distributions on /ai/ Behaviors</p>
+          <p class="meta">ポスター発表(共同2名)/ ICCITX / 査読あり</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <p class="title">日本人生徒による "curious" 発声の音声スペクトログラムに見る r の発音</p>
+          <p class="meta">口頭発表(共同2名)/ 情報処理学会(青山学院大学)</p>
+        </li>
+        <li>
+          <span class="year">2024</span>
+          <p class="title">CCV と CCCV 言語の子音取り出しにおけるネガティブトランスファー</p>
+          <p class="meta">口頭発表(単独)/ 電気・情報関係学会九州支部連合大会(鹿児島大学)</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ギャラリー -->
+    <section id="gallery">
+      <h2 class="section-title">ギャラリー</h2>
+      <p class="gallery-lead">写真をクリックすると大きく見られます</p>
+
+      <!-- 切り替えボタン -->
+      <div class="filter" role="tablist">
+        <button class="active" data-filter="all">すべて</button>
+        <button data-filter="research">🎤 研究活動</button>
+        <button data-filter="travel">✈️ 旅の記録</button>
+        <button data-filter="life">🚲 日常</button>
+      </div>
+
+      <div class="gallery">
+        <figure data-cat="research"><img src="images/research-fit2026.jpg" style="object-position: 70% center" alt="FIT2026でのポスター発表" loading="lazy"><figcaption><span class="badge">研究</span>FIT2026 ポスター発表(2026年9月)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-india-gate.jpg" alt="インド・デリーのインド門の前で" loading="lazy"><figcaption><span class="badge travel">旅</span>インド門(デリー)</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-oist.jpg" alt="沖縄科学技術大学院大学の看板の前での集合写真" loading="lazy"><figcaption><span class="badge">研究</span>沖縄科学技術大学院大学(OIST)訪問</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-kagoshima.jpg" alt="電気・情報関係学会九州支部連合大会の受付看板" loading="lazy"><figcaption><span class="badge">研究</span>九州支部連合大会で口頭発表(鹿児島大学、2024年9月)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-stepwell.jpg" alt="デリーの階段井戸で" loading="lazy"><figcaption><span class="badge travel">旅</span>デリーの階段井戸</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-cape.jpg" alt="喜望峰の看板の前で" loading="lazy"><figcaption><span class="badge travel">旅</span>喜望峰(南アフリカ)</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-conference-group.jpg" alt="学会会場で研究者の皆さんと" loading="lazy"><figcaption><span class="badge">研究</span>学会で出会った研究者の皆さんと</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-nagoya-forum.jpg" alt="名古屋大学で開かれた大学院教育改革フォーラム2024の会場" loading="lazy"><figcaption><span class="badge">研究</span>大学院教育改革フォーラム2024(名古屋大学)</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-uct.jpg" alt="ケープタウン大学の看板の前で" loading="lazy"><figcaption><span class="badge">研究</span>ケープタウン大学(南アフリカ)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-berlin-alex.jpg" style="object-position: 65% center" alt="ベルリンのアレクサンダー広場で" loading="lazy"><figcaption><span class="badge travel">旅</span>アレクサンダー広場(ベルリン)</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-iit.jpg" alt="インド工科大学の経営学部の建物の前で" loading="lazy"><figcaption><span class="badge">研究</span>インド工科大学(IIT)経営学部</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus.jpg" alt="インドの大学キャンパスにて" loading="lazy"><figcaption><span class="badge">研究</span>インドの大学キャンパスにて</figcaption></figure>
+        <figure data-cat="travel" class="wide"><img src="images/travel-jama-masjid.jpg" alt="デリーのジャマー・マスジドで友人と" loading="lazy"><figcaption><span class="badge travel">旅</span>ジャマー・マスジド(デリー)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-taj-mahal.jpg" alt="タージ・マハルの前で" loading="lazy"><figcaption><span class="badge travel">旅</span>タージ・マハル(インド)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-fort.jpg" alt="インドの赤い城門の前で" loading="lazy"><figcaption><span class="badge travel">旅</span>アーグラ城(インド)</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-seminar.jpg" alt="研究室のゼミのようす" loading="lazy"><figcaption><span class="badge">研究</span>研究室のゼミ・研究発表会</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus-rain.jpg" style="object-position: 30% center" alt="雨の日の大学キャンパスにて" loading="lazy"><figcaption><span class="badge">研究</span>雨のキャンパス訪問</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-bluesky.jpg" alt="青空の下のキャンパスで" loading="lazy"><figcaption><span class="badge travel">旅</span>青空の下で</figcaption></figure>
+        <figure data-cat="travel" class="wide"><img src="images/travel-stepwell-friend.jpg" alt="デリーの階段井戸で友人と" loading="lazy"><figcaption><span class="badge travel">旅</span>階段井戸で友人と(デリー)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-rain.jpg" alt="雨の日の渓流にて" loading="lazy"><figcaption><span class="badge travel">旅</span>雨の渓流にて</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-kobe.jpg" style="object-position: 40% center" alt="神戸のKOBEモニュメントの前で" loading="lazy"><figcaption><span class="badge travel">旅</span>神戸にて</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-forest.jpg" style="object-position: 45% center" alt="森の小道で" loading="lazy"><figcaption><span class="badge travel">旅</span>森の小道にて</figcaption></figure>
+        <figure data-cat="life"><img src="images/travel-cafe.jpg" alt="フルーツのデザートとコーヒー" loading="lazy"><figcaption><span class="badge life">日常</span>カフェでひと休み</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-friends.jpg" alt="研究仲間と" loading="lazy"><figcaption><span class="badge">研究</span>研究仲間と</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-shuri.jpg" style="object-position: 55% center" alt="首里城の正殿の前で" loading="lazy"><figcaption><span class="badge travel">旅</span>首里城(沖縄)</figcaption></figure>
+        <figure data-cat="life" class="wide"><img src="images/life-bicycle.jpg" alt="黒い折りたたみ自転車" loading="lazy"><figcaption><span class="badge life">日常</span>愛用の折りたたみ自転車</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-art-garden.jpg" alt="アートガーデンの入口で" loading="lazy"><figcaption><span class="badge travel">旅</span>アートガーデン(ハウステンボス)</figcaption></figure>
+        <figure data-cat="life" class="wide"><img src="images/life-illumination.jpg" alt="夜のイルミネーションの中で" loading="lazy"><figcaption><span class="badge life">日常</span>夜のイルミネーション</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus-summer.jpg" style="object-position: 35% center" alt="初夏のキャンパスで" loading="lazy"><figcaption><span class="badge">研究</span>初夏のキャンパスにて</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-berlin-station.jpg" alt="ベルリン・シャルロッテンブルク駅の前で" loading="lazy"><figcaption><span class="badge travel">旅</span>シャルロッテンブルク駅(ベルリン)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 写真の拡大表示 -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lb-close" aria-label="閉じる">×</button>
+      <img src="" alt="">
+      <p class="lb-caption"></p>
+    </div>
+
+  </main>
+
+  <footer>
+    <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,40 C240,90 480,0 720,36 C960,72 1200,10 1440,44 L1440,80 L0,80 Z"/>
+    </svg>
+    <div class="footer-inner">
+      <svg class="footer-illust" viewBox="0 0 120 60" aria-hidden="true">
+        <!-- 吹き出しのイラスト -->
+        <path d="M8 8 h56 a8 8 0 0 1 8 8 v18 a8 8 0 0 1 -8 8 h-36 l-10 10 v-10 h-10 a8 8 0 0 1 -8 -8 v-18 a8 8 0 0 1 8 -8z" fill="#fff"/>
+        <circle cx="24" cy="25" r="3.5" fill="#f4a6b8"/><circle cx="36" cy="25" r="3.5" fill="#f4a6b8"/><circle cx="48" cy="25" r="3.5" fill="#f4a6b8"/>
+        <path d="M70 24 h34 a8 8 0 0 1 8 8 v12 a8 8 0 0 1 -8 8 h-4 v8 l-8 -8 h-22 a8 8 0 0 1 -8 -8 v-12 a8 8 0 0 1 8 -8z" fill="#e9e2f7"/>
+        <text x="80" y="43" font-size="12" fill="#9a8790" font-family="sans-serif">Hi!</text>
+      </svg>
+      <p>Thank you for visiting!</p>
+      <p class="copy">&copy; 2026 Eri Kondo</p>
+    </div>
+  </footer>
+
+  <script>
+    // ギャラリーの切り替え
+    const buttons = document.querySelectorAll('.filter button');
+    const items = document.querySelectorAll('.gallery figure');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      items.forEach(it => it.hidden = !(f === 'all' || it.dataset.cat === f));
+    }));
+
+    // 写真の拡大表示
+    const lb = document.getElementById('lightbox');
+    const lbImg = lb.querySelector('img');
+    const lbCap = lb.querySelector('.lb-caption');
+    items.forEach(it => it.addEventListener('click', () => {
+      const img = it.querySelector('img');
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = it.querySelector('figcaption').innerText.replace(/^(研究|旅|日常)/, '');
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+    }));
+    const closeLb = () => { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); };
+    lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+
 </body>
 </html>
