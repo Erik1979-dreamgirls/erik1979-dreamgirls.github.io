@@ -56,6 +56,13 @@ body {
   transition: background 0.2s;
 }
 .site-header nav a:hover { background: var(--pink-light); }
+.site-header nav a.lang-switch {
+  margin-left: 6px;
+  border: 2px solid var(--pink);
+  color: var(--pink);
+  font-weight: 700;
+}
+.site-header nav a.lang-switch:hover { background: var(--pink); color: #fff; }
 
 /* ===== 全体のレイアウト ===== */
 main {
