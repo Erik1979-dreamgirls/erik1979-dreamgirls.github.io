@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eri Kondo | Phonetics &amp; Acoustic Analysis Research</title>
+  <meta name="description" content="Eri Kondo, doctoral student at the University of Kitakyushu. Research on acoustic analysis of second-language speech, visualization of articulatory motion, and generative AI grounded in acoustic features.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景のふわふわ飾り -->
+  <div class="bg-deco" aria-hidden="true">
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <svg class="star s1" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+    <svg class="star s2" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+    <svg class="star s3" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+  </div>
+
+  <header class="site-header">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h4l3-8 4 16 4-12 3 8 3-4h4l3-6 3 10 3-4h2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Eri Kondo
+    </a>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#research">Research</a>
+      <a href="#career">Career</a>
+      <a href="#works">Publications</a>
+      <a href="#gallery">Gallery</a>
+      <a href="index.html" class="lang-switch" lang="ja">日本語</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- トップ -->
+    <section class="hero">
+      <div class="photo-wrap">
+        <svg class="photo-blob" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M44.7,-58.3C57.2,-49.9,66.1,-35.5,70.4,-19.7C74.7,-3.9,74.4,13.3,67.4,27.1C60.4,40.9,46.7,51.3,31.6,58.7C16.5,66.1,0,70.5,-16.9,68.6C-33.8,66.7,-51.1,58.5,-61.6,45C-72.1,31.5,-75.8,12.7,-72.6,-4.2C-69.4,-21.1,-59.3,-36.1,-46.1,-44.4C-32.9,-52.7,-16.4,-54.3,0.2,-54.6C16.9,-54.9,32.2,-66.7,44.7,-58.3Z" transform="translate(100 100) scale(1.35)"/>
+        </svg>
+        <img src="images/profile.jpg" alt="Photo of Eri Kondo" class="hero-photo">
+        <div class="speech" aria-hidden="true">Hello!<br><small>こんにちは</small></div>
+        <svg class="sparkle sp1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+        <svg class="sparkle sp2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+      </div>
+      <div class="hero-text">
+        <p class="hero-sub">Phonetics / Acoustic Analysis / Speech Visualization</p>
+        <h1>Eri Kondo <span>近藤 恵理</span></h1>
+        <p>Doctoral Program, Graduate School of Environmental Engineering<br>The University of Kitakyushu</p>
+        <!-- 声の波のイラスト -->
+        <svg class="hero-wave" viewBox="0 0 320 50" aria-hidden="true">
+          <g fill="currentColor">
+            <rect x="0" y="21" width="6" height="8" rx="3"/><rect x="12" y="15" width="6" height="20" rx="3"/>
+            <rect x="24" y="8" width="6" height="34" rx="3"/><rect x="36" y="2" width="6" height="46" rx="3"/>
+            <rect x="48" y="10" width="6" height="30" rx="3"/><rect x="60" y="17" width="6" height="16" rx="3"/>
+            <rect x="72" y="5" width="6" height="40" rx="3"/><rect x="84" y="12" width="6" height="26" rx="3"/>
+            <rect x="96" y="19" width="6" height="12" rx="3"/><rect x="108" y="9" width="6" height="32" rx="3"/>
+            <rect x="120" y="3" width="6" height="44" rx="3"/><rect x="132" y="14" width="6" height="22" rx="3"/>
+            <rect x="144" y="20" width="6" height="10" rx="3"/><rect x="156" y="11" width="6" height="28" rx="3"/>
+            <rect x="168" y="6" width="6" height="38" rx="3"/><rect x="180" y="16" width="6" height="18" rx="3"/>
+            <rect x="192" y="21" width="6" height="8" rx="3"/><rect x="204" y="13" width="6" height="24" rx="3"/>
+            <rect x="216" y="7" width="6" height="36" rx="3"/><rect x="228" y="15" width="6" height="20" rx="3"/>
+            <rect x="240" y="20" width="6" height="10" rx="3"/><rect x="252" y="12" width="6" height="26" rx="3"/>
+            <rect x="264" y="17" width="6" height="16" rx="3"/><rect x="276" y="21" width="6" height="8" rx="3"/>
+            <rect x="288" y="18" width="6" height="14" rx="3"/><rect x="300" y="22" width="6" height="6" rx="3"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 波の区切り線 -->
+    <svg class="divider" viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 15 Q 25 0 50 15 T 100 15 T 150 15 T 200 15 T 250 15 T 300 15 T 350 15 T 400 15 T 450 15 T 500 15 T 550 15 T 600 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+    </svg>
+
+    <!-- プロフィール -->
+    <section id="profile" class="card">
+      <h2>Profile</h2>
+      <p>
+        With a background in English linguistics and discourse studies, I now study spoken language as <em>sound</em> at a graduate school of engineering. I analyze the pronunciation of non-native speakers of Japanese and Japanese learners of English through formants (the acoustic features of vowel resonance) using tools such as Praat, and I explore ways to make the results visible and to combine them with generative AI.
+      </p>
+      <ul class="tags">
+        <li>Phonetics</li>
+        <li>Acoustic Analysis</li>
+        <li>L2 Pronunciation</li>
+        <li>Japanese Language Education</li>
+        <li>English Education</li>
+        <li>Generative AI</li>
+      </ul>
+    </section>
+
+    <!-- 研究内容 -->
+    <section id="research">
+      <h2 class="section-title">Research</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- マイクと声の波 -->
+            <svg viewBox="0 0 160 110">
+              <circle cx="80" cy="55" r="48" fill="#fde2e8"/>
+              <path d="M30 40 q-10 15 0 30 M20 32 q-16 23 0 46" fill="none" stroke="#c9b8ec" stroke-width="4" stroke-linecap="round"/>
+              <path d="M130 40 q10 15 0 30 M140 32 q16 23 0 46" fill="none" stroke="#c9b8ec" stroke-width="4" stroke-linecap="round"/>
+              <rect x="66" y="22" width="28" height="46" rx="14" fill="#f4a6b8"/>
+              <path d="M72 34h16 M72 42h16 M72 50h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+              <path d="M58 56 q0 22 22 22 q22 0 22 -22" fill="none" stroke="#5a4a52" stroke-width="4" stroke-linecap="round"/>
+              <path d="M80 78 v12 M68 92 h24" stroke="#5a4a52" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="120" cy="20" r="4" fill="#ffd6a5"/><circle cx="38" cy="92" r="3" fill="#ffd6a5"/>
+            </svg>
+          </div>
+          <h3>Acoustic Analysis of Learner Speech</h3>
+          <p>I analyze formants (F1, F2) in speech such as non-native speakers' Japanese <i>watashi</i>, and Japanese learners' English /r/, consonant clusters and the diphthong /ai/, to identify L1 influence and error patterns.</p>
+        </article>
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- 母音図(F1・F2)のグラフ -->
+            <svg viewBox="0 0 160 110">
+              <rect x="22" y="8" width="116" height="94" rx="18" fill="#e9e2f7"/>
+              <path d="M40 24 L120 24 L104 88 L60 88 Z" fill="#fff" stroke="#c9b8ec" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="44" cy="28" r="6" fill="#f4a6b8"/><circle cx="116" cy="28" r="6" fill="#a8d8c8"/>
+              <circle cx="82" cy="86" r="6" fill="#ffd6a5"/><circle cx="64" cy="56" r="5" fill="#f4a6b8" opacity=".6"/>
+              <circle cx="98" cy="50" r="5" fill="#a8d8c8" opacity=".6"/>
+              <path d="M50 34 Q 70 70 80 80" fill="none" stroke="#5a4a52" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/>
+              <path d="M74 76 l7 5 l1 -9" fill="none" stroke="#5a4a52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="30" y="20" font-size="10" fill="#9a8790" font-family="sans-serif">F2</text>
+              <text x="124" y="98" font-size="10" fill="#9a8790" font-family="sans-serif">F1</text>
+            </svg>
+          </div>
+          <h3>Visualizing Articulatory Motion</h3>
+          <p>Instead of static spectrograms, I am developing a system that maps normalized F1 and F2 to two-dimensional coordinates, visualizing mouth movement in real time.</p>
+        </article>
+        <article class="card">
+          <div class="illust" aria-hidden="true">
+            <!-- 音から絵が生まれるイラスト -->
+            <svg viewBox="0 0 160 110">
+              <circle cx="80" cy="55" r="48" fill="#fff1e6"/>
+              <g fill="#c9b8ec">
+                <rect x="14" y="48" width="5" height="14" rx="2.5"/><rect x="23" y="40" width="5" height="30" rx="2.5"/>
+                <rect x="32" y="46" width="5" height="18" rx="2.5"/><rect x="41" y="36" width="5" height="38" rx="2.5"/>
+              </g>
+              <path d="M52 55 h12 l-5 -5 M64 55 l-5 5" fill="none" stroke="#5a4a52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="72" y="26" width="66" height="56" rx="10" fill="#fff" stroke="#f4a6b8" stroke-width="4"/>
+              <circle cx="120" cy="42" r="7" fill="#ffd6a5"/>
+              <path d="M76 76 l20 -22 l14 14 l8 -8 l16 16 z" fill="#a8d8c8"/>
+              <path d="M142 14 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z" fill="#f4a6b8"/>
+              <path d="M66 18 l1.5 4 l4 1.5 l-4 1.5 l-1.5 4 l-1.5 -4 l-4 -1.5 l4 -1.5 z" fill="#ffd6a5"/>
+            </svg>
+          </div>
+          <h3>Generative AI Grounded in Acoustics</h3>
+          <p>I propose a low-latency, explainable text-to-image framework that maps acoustic features extracted with Librosa and the Short-Time Fourier Transform (STFT) directly to visual motion and brightness.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 経歴 -->
+    <section id="career" class="card">
+      <h2>Career</h2>
+      <h3 class="sub">Education</h3>
+      <dl class="timeline">
+        <dt>Mar 2001</dt><dd>B.A. in English, Faculty of Letters, Japan Women's University</dd>
+        <dt>Mar 2003</dt><dd>M.A. in English, Graduate School of Letters, Japan Women's University (Thesis: <i>Left-dislocation in American English Discourse</i>)</dd>
+        <dt>Apr 2024</dt><dd>Entered the Doctoral Program, Graduate School of Environmental Engineering, The University of Kitakyushu</dd>
+        <dt>Sep 2025</dt><dd>Non-degree student (Japanese language minor), Distance Learning Program, Otemae University</dd>
+      </dl>
+
+      <h3 class="sub">Teaching Experience</h3>
+      <dl class="timeline">
+        <dt>Apr 2002 – Mar 2003</dt><dd>Teaching Assistant, Sociolinguistics</dd>
+        <dt>Jul 2024</dt><dd>Teaching Assistant, campus visit program for Yahata-Minami High School</dd>
+        <dt>Oct 2025 – Jan 2026</dt><dd>Teaching Assistant, Introduction to Algorithms</dd>
+      </dl>
+
+      <div class="grid two">
+        <div>
+          <h3 class="sub">Licenses &amp; Languages</h3>
+          <ul class="plain">
+            <li>Advanced Teaching License, Junior High School (English)</li>
+            <li>Advanced Teaching License, Senior High School (English)</li>
+            <li>English: CEFR C1 (self-assessed), TOEIC 790</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">Memberships &amp; Awards</h3>
+          <ul class="plain">
+            <li>IEEE, ACM, Information Processing Society of Japan (IPSJ)</li>
+            <li>The Linguistic Society of Japan</li>
+            <li>JST Scholarship Recipient (2024–)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 業績 -->
+    <section id="works" class="card">
+      <h2>Publications</h2>
+
+      <h3 class="sub">Journal &amp; Conference Papers</h3>
+      <ol class="works" reversed>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Acoustic Variability of the /ai/ Diphthong: The Impact of Phonetic Context and Articulatory Behavior</p>
+          <p class="meta">3 authors / IEEE / Peer-reviewed</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Beyond Symbolic Representation in Text-to-Image: A Low-Latency Generative AI Framework Grounded in Acoustic and Explainable Mapping</p>
+          <p class="meta">Kamran Muhammad, Eri Kondo, Takehito Hayami / Boston journal / Peer-reviewed</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Foreigners' Watashi, in Speech Productions, Analyzed as Japanese Acoustic Features and Errors</p>
+          <p class="meta">Eri Kondo, Kamran Muhammad, Takehito Hayami / IEEE ICCITX / Peer-reviewed</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Systematic Visualization of Articulatory Motion and Formant-to-Coordinate Mapping Across Classes and Groups</p>
+          <p class="meta">Eri Kondo, Kamran Muhammad, Takehito Hayami / IEEE ICCITX / Peer-reviewed</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <p class="title">Acoustic Tendencies through Praat</p>
+          <p class="meta">4 authors / International Journal of Latest Research in Humanities and Social Science, Vol. 8, Issue 11, pp. 39-57</p>
+        </li>
+        <li>
+          <span class="year">2022</span>
+          <p class="title">Discourse-Pragmatic Functions for Applications to Shared and Thematic Information Structures</p>
+          <p class="meta">Sole author / Global Journal of Human Social Science: G - Linguistics &amp; Education, Vol. 22, Issue 2, pp. 1-13 / Peer-reviewed</p>
+        </li>
+      </ol>
+
+      <h3 class="sub">Presentations</h3>
+      <ol class="works" reversed>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Text-to-Speech and Image: Real-time Interactive AI Possibilities and Educational Users</p>
+          <p class="meta">Oral presentation (3 authors) / FIT2026</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">Japanese Language Learners and Cognition Examined through Gorilla Psychological Experiments: A Report from Remote Instruction in a Japanese-Language Volunteer Internship</p>
+          <p class="meta">Oral presentation (2 authors) / FIT2026</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <p class="title">F1 and F2 Distributions on /ai/ Behaviors</p>
+          <p class="meta">Poster presentation (2 authors) / ICCITX / Peer-reviewed</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <p class="title">The /r/ Sound in Japanese Students' Pronunciation of "curious": A Speech Spectrogram Analysis</p>
+          <p class="meta">Oral presentation (2 authors) / Information Processing Society of Japan (Aoyama Gakuin University)</p>
+        </li>
+        <li>
+          <span class="year">2024</span>
+          <p class="title">Negative Transfer in Consonant Extraction between CCV and CCCV Languages</p>
+          <p class="meta">Oral presentation (sole author) / Joint Conference of Electrical, Electronics and Information Engineers in Kyushu (Kagoshima University)</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ギャラリー -->
+    <section id="gallery">
+      <h2 class="section-title">Gallery</h2>
+      <p class="gallery-lead">Click a photo to enlarge it</p>
+
+      <!-- 切り替えボタン -->
+      <div class="filter" role="tablist">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="research">🎤 Research</button>
+        <button data-filter="travel">✈️ Travel</button>
+        <button data-filter="life">🚲 Daily Life</button>
+      </div>
+
+      <div class="gallery">
+        <figure data-cat="research"><img src="images/research-fit2026.jpg" style="object-position: 70% center" alt="Poster presentation at FIT2026" loading="lazy"><figcaption><span class="badge">Research</span>FIT2026 poster presentation (Sep 2026)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-india-gate.jpg" alt="At India Gate, Delhi" loading="lazy"><figcaption><span class="badge travel">Travel</span>India Gate, Delhi</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-oist.jpg" alt="Group photo at the Okinawa Institute of Science and Technology" loading="lazy"><figcaption><span class="badge">Research</span>Visit to OIST (Okinawa Institute of Science and Technology)</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-kagoshima.jpg" alt="Registration sign at the Kyushu joint conference" loading="lazy"><figcaption><span class="badge">Research</span>Oral presentation at the Kyushu joint conference (Kagoshima University, Sep 2024)</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-stepwell.jpg" alt="At a stepwell in Delhi" loading="lazy"><figcaption><span class="badge travel">Travel</span>Stepwell in Delhi</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-cape.jpg" alt="At the Cape of Good Hope sign" loading="lazy"><figcaption><span class="badge travel">Travel</span>Cape of Good Hope, South Africa</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-conference-group.jpg" alt="With fellow researchers at a conference" loading="lazy"><figcaption><span class="badge">Research</span>With researchers I met at a conference</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-nagoya-forum.jpg" alt="Forum for Graduate School Educational Reform 2024 at Nagoya University" loading="lazy"><figcaption><span class="badge">Research</span>Forum for Graduate School Educational Reform 2024 (Nagoya University)</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-uct.jpg" alt="At the University of Cape Town sign" loading="lazy"><figcaption><span class="badge">Research</span>University of Cape Town, South Africa</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-berlin-alex.jpg" style="object-position: 65% center" alt="At Alexanderplatz, Berlin" loading="lazy"><figcaption><span class="badge travel">Travel</span>Alexanderplatz, Berlin</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-iit.jpg" alt="In front of the Department of Management Studies, IIT" loading="lazy"><figcaption><span class="badge">Research</span>Department of Management Studies, IIT</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus.jpg" alt="On a university campus in India" loading="lazy"><figcaption><span class="badge">Research</span>University campus in India</figcaption></figure>
+        <figure data-cat="travel" class="wide"><img src="images/travel-jama-masjid.jpg" alt="With a friend at Jama Masjid, Delhi" loading="lazy"><figcaption><span class="badge travel">Travel</span>Jama Masjid, Delhi</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-taj-mahal.jpg" alt="In front of the Taj Mahal" loading="lazy"><figcaption><span class="badge travel">Travel</span>Taj Mahal, India</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-fort.jpg" alt="In front of a red fort gate in India" loading="lazy"><figcaption><span class="badge travel">Travel</span>Agra Fort, India</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-seminar.jpg" alt="A lab seminar" loading="lazy"><figcaption><span class="badge">Research</span>Lab seminar and research presentations</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus-rain.jpg" style="object-position: 30% center" alt="On a university campus on a rainy day" loading="lazy"><figcaption><span class="badge">Research</span>Campus visit on a rainy day</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-bluesky.jpg" alt="On a campus under a blue sky" loading="lazy"><figcaption><span class="badge travel">Travel</span>Under the blue sky</figcaption></figure>
+        <figure data-cat="travel" class="wide"><img src="images/travel-stepwell-friend.jpg" alt="With a friend at a stepwell in Delhi" loading="lazy"><figcaption><span class="badge travel">Travel</span>With a friend at a stepwell, Delhi</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-rain.jpg" alt="By a mountain stream on a rainy day" loading="lazy"><figcaption><span class="badge travel">Travel</span>By a stream in the rain</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-kobe.jpg" style="object-position: 40% center" alt="At the KOBE monument" loading="lazy"><figcaption><span class="badge travel">Travel</span>In Kobe</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-forest.jpg" style="object-position: 45% center" alt="On a forest path" loading="lazy"><figcaption><span class="badge travel">Travel</span>On a forest path</figcaption></figure>
+        <figure data-cat="life"><img src="images/travel-cafe.jpg" alt="Fruit dessert and coffee" loading="lazy"><figcaption><span class="badge life">Life</span>A coffee break</figcaption></figure>
+        <figure data-cat="research" class="wide"><img src="images/research-friends.jpg" alt="With research colleagues" loading="lazy"><figcaption><span class="badge">Research</span>With research colleagues</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-shuri.jpg" style="object-position: 55% center" alt="In front of Shuri Castle" loading="lazy"><figcaption><span class="badge travel">Travel</span>Shuri Castle, Okinawa</figcaption></figure>
+        <figure data-cat="life" class="wide"><img src="images/life-bicycle.jpg" alt="A black folding bicycle" loading="lazy"><figcaption><span class="badge life">Life</span>My favorite folding bike</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-art-garden.jpg" alt="At the entrance of the Art Garden" loading="lazy"><figcaption><span class="badge travel">Travel</span>Art Garden, Huis Ten Bosch</figcaption></figure>
+        <figure data-cat="life" class="wide"><img src="images/life-illumination.jpg" alt="Among winter illuminations at night" loading="lazy"><figcaption><span class="badge life">Life</span>Evening illuminations</figcaption></figure>
+        <figure data-cat="research"><img src="images/research-campus-summer.jpg" style="object-position: 35% center" alt="On a campus in early summer" loading="lazy"><figcaption><span class="badge">Research</span>Campus in early summer</figcaption></figure>
+        <figure data-cat="travel"><img src="images/travel-berlin-station.jpg" alt="In front of Berlin-Charlottenburg station" loading="lazy"><figcaption><span class="badge travel">Travel</span>Berlin-Charlottenburg Station</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 写真の拡大表示 -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lb-close" aria-label="Close">×</button>
+      <img src="" alt="">
+      <p class="lb-caption"></p>
+    </div>
+
+  </main>
+
+  <footer>
+    <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,40 C240,90 480,0 720,36 C960,72 1200,10 1440,44 L1440,80 L0,80 Z"/>
+    </svg>
+    <div class="footer-inner">
+      <svg class="footer-illust" viewBox="0 0 120 60" aria-hidden="true">
+        <!-- 吹き出しのイラスト -->
+        <path d="M8 8 h56 a8 8 0 0 1 8 8 v18 a8 8 0 0 1 -8 8 h-36 l-10 10 v-10 h-10 a8 8 0 0 1 -8 -8 v-18 a8 8 0 0 1 8 -8z" fill="#fff"/>
+        <circle cx="24" cy="25" r="3.5" fill="#f4a6b8"/><circle cx="36" cy="25" r="3.5" fill="#f4a6b8"/><circle cx="48" cy="25" r="3.5" fill="#f4a6b8"/>
+        <path d="M70 24 h34 a8 8 0 0 1 8 8 v12 a8 8 0 0 1 -8 8 h-4 v8 l-8 -8 h-22 a8 8 0 0 1 -8 -8 v-12 a8 8 0 0 1 8 -8z" fill="#e9e2f7"/>
+        <text x="80" y="43" font-size="12" fill="#9a8790" font-family="sans-serif">Hi!</text>
+      </svg>
+      <p>Thank you for visiting!</p>
+      <p class="copy">&copy; 2026 Eri Kondo</p>
+    </div>
+  </footer>
+
+  <script>
+    // ギャラリーの切り替え
+    const buttons = document.querySelectorAll('.filter button');
+    const items = document.querySelectorAll('.gallery figure');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      items.forEach(it => it.hidden = !(f === 'all' || it.dataset.cat === f));
+    }));
+
+    // 写真の拡大表示
+    const lb = document.getElementById('lightbox');
+    const lbImg = lb.querySelector('img');
+    const lbCap = lb.querySelector('.lb-caption');
+    items.forEach(it => it.addEventListener('click', () => {
+      const img = it.querySelector('img');
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = it.querySelector('figcaption').innerText.replace(/^(Research|Travel|Life)/, '');
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+    }));
+    const closeLb = () => { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); };
+    lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+
+</body>
+</html>
